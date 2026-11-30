@@ -1,10 +1,22 @@
-- 👋 Hi, I’m @truelena
-- 👀 I’m interested in ...
-- 🌱 I’m currently learning Kotlin and Android Studio.
-- 💞️ I’m looking to collaborate on ...
-- 📫 How to reach me ...
+### Привет, я Елена 👋
 
-<!---
-truelena/truelena is a ✨ special ✨ repository because its `README.md` (this file) appears on your GitHub profile.
-You can click the Preview link to take a look at your changes.
---->
+**Младший системный аналитик / Координатор ИТ-проектов**  
+Перехожу в IT после более 10 лет в банковском секторе. Умею разбираться в сложных бизнес-процессах и переводить требования регламентов на язык архитектуры, спецификаций и кода.
+
+---
+
+### Инструменты и стек
+* **Системный анализ:** BPMN 2.0, UML (draw.io), описание процессов, сбор требований, критерии приёмки
+* **Интеграции и данные:** REST API, JSON, базовый SQL (SQLite)
+* **Разработка и прототипирование:** Python (Aiogram, интеграция с LLM API), Kotlin (Jetpack Compose), Git
+
+---
+
+### Ключевые проекты
+
+* **[AML Scoring Bot](https://github.com/truelena/AML_Scoring_Bot)** — ИИ-ассистент в Telegram для первичного AML/KYC комплаенс-контроля операций юрлиц (115-ФЗ).  
+  *Стек и артефакты:* Python, Aiogram, SQLite, LLM API, валидация JSON-ответов, схемы процессов BPMN и UML.  
+
+* **Модель расчёта переплаты за ЖКХ** — Android-приложение, доведённое от проработки логики и валидации данных до релиза и модерации в RuStore.  
+  *Стек:* Kotlin, Jetpack Compose.  
+  [Страница в RuStore](https://www.rustore.ru/catalog/app/com.example.heatingcalculator.release)
